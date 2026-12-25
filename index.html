@@ -12,47 +12,51 @@
 <link rel="stylesheet" href="biblio/bouton-cadre.css">
 <script type="module" src="biblio/pose.js"></script>
 <style>
-.compo-f10c81b8 { position: relative; overflow: clip; background: #f9f8f3; color: #113875; }
-.compo-f10c81b8 .nappe { position: relative; isolation: isolate; padding: clamp(2rem,5vw,5rem) 1rem 2.5rem; border-inline: clamp(5px,1vw,17px) double #17479b; }
-.compo-f10c81b8 .lin { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .24; z-index: -1; }
-.compo-f10c81b8 .dresse { max-width: 90rem; margin: auto; display: grid; align-items: center; justify-items: center; gap: 1.7rem; }
-.compo-f10c81b8 .place { position: relative; width: min(100%,42rem); aspect-ratio: 1.16; container-type: inline-size; }
-.compo-f10c81b8 .porcelaine { width: 76%; aspect-ratio: 1; position: absolute; left: 12%; top: 6%; display: grid; place-items: center; border-radius: 50%; box-shadow: 0 1.3rem 2rem -1.1rem #193a6359,0 .3rem .5rem #17345a22; }
-.compo-f10c81b8 .peinture { position: absolute; inset: 0; width: 100%; height: 100%; }
-.compo-f10c81b8 .porcelaine h1 { position: relative; z-index: 1; font-family: var(--titre); font-size: 9cqw; font-weight: 500; line-height: .98; letter-spacing: -.055em; text-align: center; color: #113875; margin: 0; max-width: 70%; text-wrap: balance; }
-.compo-f10c81b8 .porcelaine h1 span { display: block; font-family: var(--corps); font-size: 3.5cqw; font-weight: 500; letter-spacing: .02em; margin-top: .8em; }
-.compo-f10c81b8 .fourchette, .compo-f10c81b8 .couteau, .compo-f10c81b8 .verre, .compo-f10c81b8 .serviette { position: absolute; filter: drop-shadow(2px 5px 3px #17345a28); }
-.compo-f10c81b8 .fourchette { width: 7%; left: 2%; top: 26%; }
-.compo-f10c81b8 .couteau { width: 6.5%; right: 2%; top: 26%; }
-.compo-f10c81b8 .verre { width: 18%; right: 0; top: -3%; }
-.compo-f10c81b8 .serviette { width: 18%; height: 64%; left: -4%; top: 23%; background: repeating-linear-gradient(90deg,#ad3026 0 3px,#c23b2c 3px 6px); clip-path: polygon(0 4%,90% 0,100% 97%,8% 100%); rotate: -7deg; }
-.compo-f10c81b8 .serviette div { position: absolute; inset: 6% 10%; border-block: 3px double #f5d3b8; }
-.compo-f10c81b8 .invitation { text-align: center; max-width: 29rem; }
-.compo-f10c81b8 .invitation p { font-size: clamp(1.15rem,2.4vw,2rem); line-height: 1.28; margin: 0 auto 1.4rem; text-wrap: balance; color: #143668; }
-.compo-f10c81b8 .liens { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem 1.6rem; }
-.compo-f10c81b8 .liens .btn { background: #a92d21; color: white; border-color: #a92d21; padding: .95rem 1.35rem; }
-.compo-f10c81b8 .decouvrir { color: #113875; font-weight: 600; text-decoration: underline; text-underline-offset: .3em; padding: .65rem 0; }
-.compo-f10c81b8 .invitation .precision { font-size: .91rem; line-height: 1.5; margin: 1rem 0 0; color: #40566e; }
-@media(min-width:52rem) { .compo-f10c81b8 .nappe { padding: clamp(3rem,6vw,7rem) 5vw; }
-.compo-f10c81b8 .dresse { grid-template-columns: minmax(0,1.65fr) minmax(17rem,1fr); gap: 4vw; min-height: 62svh; }
-.compo-f10c81b8 .place { width: 100%; max-width: 53rem; }
-.compo-f10c81b8 .invitation { text-align: left; }
-.compo-f10c81b8 .invitation p { margin-inline: 0; }
-.compo-f10c81b8 .liens { justify-content: flex-start; align-items: flex-start; flex-direction: column; }
-.compo-f10c81b8 .porcelaine h1 { font-size: 8.6cqw; } }
-@media(prefers-reduced-motion:no-preference) { .compo-f10c81b8 .peinture { animation: compo-f10c81b8-faiencePose 1.15s cubic-bezier(.2,.7,.2,1) both; }
-@keyframes compo-f10c81b8-faiencePose { from { transform: rotate(-17deg) scale(.91); } to { transform: rotate(0) scale(1); } }
-@supports(animation-timeline:scroll()) { .compo-f10c81b8 .fourchette, .compo-f10c81b8 .couteau, .compo-f10c81b8 .verre, .compo-f10c81b8 .serviette { animation-timing-function: linear; animation-fill-mode: both; animation-timeline: scroll(root block); animation-duration: auto; }
-.compo-f10c81b8 .serviette { animation-name: compo-f10c81b8-lingePose; animation-range: 0 12vh; }
-.compo-f10c81b8 .fourchette { animation-name: compo-f10c81b8-fourchettePose; animation-range: 0 17vh; }
-.compo-f10c81b8 .couteau { animation-name: compo-f10c81b8-couteauPose; animation-range: 0 20vh; }
-.compo-f10c81b8 .verre { animation-name: compo-f10c81b8-verrePose; animation-range: 0 23vh; }
-@keyframes compo-f10c81b8-lingePose { from { transform: translate(-24%,8%) rotate(-8deg); } to { transform: none; } }
-@keyframes compo-f10c81b8-fourchettePose { from { transform: translate(-62%,12%) rotate(-8deg); } to { transform: none; } }
-@keyframes compo-f10c81b8-couteauPose { from { transform: translate(58%,14%) rotate(7deg); } to { transform: none; } }
-@keyframes compo-f10c81b8-verrePose { from { transform: translate(17%,-16%) scale(.86); } to { transform: none; } } } }
-@media (prefers-reduced-motion: reduce) { .compo-f10c81b8, .compo-f10c81b8 *, .compo-f10c81b8 *::before, .compo-f10c81b8 *::after { animation: none !important; transition: none !important; } }
-@supports not (animation-timeline: view()) { .compo-f10c81b8, .compo-f10c81b8 *, .compo-f10c81b8 *::before, .compo-f10c81b8 *::after { animation: none !important; transition: none !important; } }
+.compo-14d38e78 { position: relative; overflow: clip; background: #f9f8f3; color: #113875; }
+.compo-14d38e78 .nappe { position: relative; isolation: isolate; padding: clamp(2rem,5vw,5rem) 1rem 2.5rem; border-inline: clamp(5px,1vw,17px) double #17479b; }
+.compo-14d38e78 .lin { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .24; z-index: -1; }
+.compo-14d38e78 .dresse { max-width: 90rem; margin: auto; display: grid; align-items: center; justify-items: center; gap: 1.7rem; }
+.compo-14d38e78 .place { position: relative; width: min(100%,42rem); aspect-ratio: 1.16; container-type: inline-size; }
+.compo-14d38e78 .porcelaine { width: 76%; aspect-ratio: 1; position: absolute; left: 12%; top: 6%; display: grid; place-items: center; border-radius: 50%; box-shadow: 0 1.3rem 2rem -1.1rem #193a6359,0 .3rem .5rem #17345a22; }
+.compo-14d38e78 .peinture { position: absolute; inset: 0; width: 100%; height: 100%; }
+.compo-14d38e78 .porcelaine h1 { position: relative; z-index: 1; font-family: var(--titre); font-size: 9cqw; font-weight: 500; line-height: .98; letter-spacing: -.055em; text-align: center; color: #113875; margin: 0; max-width: 70%; text-wrap: balance; }
+.compo-14d38e78 .porcelaine h1 span { display: block; font-family: var(--corps); font-size: 3.5cqw; font-weight: 500; letter-spacing: .02em; margin-top: .8em; }
+.compo-14d38e78 .fourchette, .compo-14d38e78 .couteau, .compo-14d38e78 .verre, .compo-14d38e78 .serviette { position: absolute; filter: drop-shadow(2px 5px 3px #17345a28); }
+.compo-14d38e78 .fourchette { width: 7%; left: 2%; top: 26%; }
+.compo-14d38e78 .couteau { width: 6.5%; right: 2%; top: 26%; }
+.compo-14d38e78 .verre { width: 18%; right: 0; top: -3%; }
+.compo-14d38e78 .serviette { width: 18%; height: 64%; left: -4%; top: 23%; background: repeating-linear-gradient(90deg,#ad3026 0 3px,#c23b2c 3px 6px); clip-path: polygon(0 4%,90% 0,100% 97%,8% 100%); rotate: -7deg; }
+.compo-14d38e78 .serviette div { position: absolute; inset: 6% 10%; border-block: 3px double #f5d3b8; }
+.compo-14d38e78 .invitation { text-align: center; max-width: 29rem; min-width: 0; }
+.compo-14d38e78 .invitation p { font-size: clamp(1.15rem,2.4vw,2rem); line-height: 1.28; margin: 0 auto 1.4rem; text-wrap: balance; color: #143668; }
+.compo-14d38e78 .liens { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem 1.6rem; }
+.compo-14d38e78 .nappe .invitation .liens a.btn[href='reservation.html'], .compo-14d38e78 .nappe .invitation .liens a.btn[href='reservation.html']:is(:visited,:hover,:focus,:focus-visible,:active) { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; max-width: 100%; min-height: 3.35rem; background: #123e91!important; background-image: none!important; color: #fff!important; -webkit-text-fill-color: #fff!important; border: 2px solid #123e91!important; box-shadow: none!important; opacity: 1!important; visibility: visible!important; mix-blend-mode: normal!important; padding: .95rem 1.35rem; font-size: 1rem; font-weight: 600; line-height: 1.35; text-align: center; white-space: normal; text-decoration: none; position: relative; isolation: isolate; animation: none!important; transition: none!important; }
+.compo-14d38e78 .nappe .invitation .liens a.btn[href='reservation.html']::before, .compo-14d38e78 .nappe .invitation .liens a.btn[href='reservation.html']::after { content: none!important; display: none!important; }
+.compo-14d38e78 .nappe .invitation .liens a.btn[href='reservation.html'] span { color: #fff!important; -webkit-text-fill-color: #fff!important; opacity: 1!important; visibility: visible!important; background: transparent!important; transform: none!important; }
+.compo-14d38e78 .nappe .invitation .liens a.btn[href='reservation.html']:hover { text-decoration: underline; text-underline-offset: .22em; }
+.compo-14d38e78 .nappe .invitation .liens a.btn[href='reservation.html']:focus-visible { outline: 3px solid #102d58!important; outline-offset: 5px; }
+.compo-14d38e78 .decouvrir { color: #113875; font-weight: 600; text-decoration: underline; text-underline-offset: .3em; padding: .65rem 0; }
+.compo-14d38e78 .invitation .precision { font-size: .91rem; line-height: 1.5; margin: 1rem 0 0; color: #40566e; }
+@media(min-width:52rem) { .compo-14d38e78 .nappe { padding: clamp(3rem,6vw,7rem) 5vw; }
+.compo-14d38e78 .dresse { grid-template-columns: minmax(0,1.65fr) minmax(17rem,1fr); gap: 4vw; min-height: 62svh; }
+.compo-14d38e78 .place { width: 100%; max-width: 53rem; }
+.compo-14d38e78 .invitation { text-align: left; }
+.compo-14d38e78 .invitation p { margin-inline: 0; }
+.compo-14d38e78 .liens { justify-content: flex-start; align-items: flex-start; flex-direction: column; }
+.compo-14d38e78 .porcelaine h1 { font-size: 8.6cqw; } }
+@media(prefers-reduced-motion:no-preference) { .compo-14d38e78 .peinture { animation: compo-14d38e78-faiencePose 1.15s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes compo-14d38e78-faiencePose { from { transform: rotate(-17deg) scale(.91); } to { transform: rotate(0) scale(1); } }
+@supports(animation-timeline:scroll()) { .compo-14d38e78 .fourchette, .compo-14d38e78 .couteau, .compo-14d38e78 .verre, .compo-14d38e78 .serviette { animation-timing-function: linear; animation-fill-mode: both; animation-timeline: scroll(root block); animation-duration: auto; }
+.compo-14d38e78 .serviette { animation-name: compo-14d38e78-lingePose; animation-range: 0 12vh; }
+.compo-14d38e78 .fourchette { animation-name: compo-14d38e78-fourchettePose; animation-range: 0 17vh; }
+.compo-14d38e78 .couteau { animation-name: compo-14d38e78-couteauPose; animation-range: 0 20vh; }
+.compo-14d38e78 .verre { animation-name: compo-14d38e78-verrePose; animation-range: 0 23vh; }
+@keyframes compo-14d38e78-lingePose { from { transform: translate(-24%,8%) rotate(-8deg); } to { transform: none; } }
+@keyframes compo-14d38e78-fourchettePose { from { transform: translate(-62%,12%) rotate(-8deg); } to { transform: none; } }
+@keyframes compo-14d38e78-couteauPose { from { transform: translate(58%,14%) rotate(7deg); } to { transform: none; } }
+@keyframes compo-14d38e78-verrePose { from { transform: translate(17%,-16%) scale(.86); } to { transform: none; } } } }
+@media (prefers-reduced-motion: reduce) { .compo-14d38e78, .compo-14d38e78 *, .compo-14d38e78 *::before, .compo-14d38e78 *::after { animation: none !important; transition: none !important; } }
+@supports not (animation-timeline: view()) { .compo-14d38e78, .compo-14d38e78 *, .compo-14d38e78 *::before, .compo-14d38e78 *::after { animation: none !important; transition: none !important; } }
 .compo-3c9642b1 { background: #133d88; color: #fffdf5; overflow: hidden; }
 .compo-3c9642b1 .partage { display: grid; max-width: 100rem; margin: auto; padding: 4.5rem 6vw 5rem; gap: 2.5rem; align-items: center; }
 .compo-3c9642b1 .mots { max-width: 33rem; position: relative; z-index: 1; }
@@ -88,18 +92,16 @@
 @keyframes compo-4cf2e078-huileTombe { from { transform: translateY(-65%) rotate(-17deg); } to { transform: none; } } } }
 @media (prefers-reduced-motion: reduce) { .compo-4cf2e078, .compo-4cf2e078 *, .compo-4cf2e078 *::before, .compo-4cf2e078 *::after { animation: none !important; transition: none !important; } }
 @supports not (animation-timeline: view()) { .compo-4cf2e078, .compo-4cf2e078 *, .compo-4cf2e078 *::before, .compo-4cf2e078 *::after { animation: none !important; transition: none !important; } }
-.compo-68ff9554 { background: #f4f7fc; color: #173967; }
-.compo-68ff9554 .fete { display: grid; gap: 2.3rem; max-width: 76rem; margin: auto; padding: 4.5rem 7vw; align-items: center; }
-.compo-68ff9554 .recit { max-width: 34rem; }
-.compo-68ff9554 .recit h2 { font-family: var(--titre); font-size: clamp(2.8rem,5.7vw,5.6rem); line-height: 1.03; letter-spacing: -.04em; font-weight: 500; margin: 0 0 1.6rem; color: #123e87; }
-.compo-68ff9554 .recit p { font-size: clamp(1rem,1.4vw,1.2rem); line-height: 1.65; margin: 0 0 1rem; color: inherit; }
-.compo-68ff9554 .fete figure { width: min(100%,22rem); margin: 0 auto; }
-.compo-68ff9554 .fete img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 49% 51% 46% 54% / 56% 56% 44% 44%; border: 6px solid #fff; outline: 2px solid #24519a; }
-.compo-68ff9554 .fete figure p { font-size: .94rem; line-height: 1.5; margin: 1.2rem 0 0; color: #405779; }
-@media(min-width:52rem) { .compo-68ff9554 .fete { grid-template-columns: 1.3fr .85fr; gap: 8vw; padding-block: 6rem; }
-.compo-68ff9554 .fete figure { rotate: 3deg; }
-.compo-68ff9554 .fete figure p { rotate: -3deg; } }
-@media (prefers-reduced-motion: reduce) { .compo-68ff9554, .compo-68ff9554 *, .compo-68ff9554 *::before, .compo-68ff9554 *::after { animation: none !important; transition: none !important; } }
+.compo-c6f80b3b { background: #f4f7fc; color: #123e87; }
+.compo-c6f80b3b .suite { max-width: 76rem; margin: auto; padding: 1.2rem 6vw; }
+.compo-c6f80b3b .suite a { display: flex; align-items: center; justify-content: center; gap: clamp(1rem,3vw,2rem); width: fit-content; max-width: 100%; margin: auto; color: #123e87; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; font-size: clamp(1.05rem,1.8vw,1.4rem); line-height: 1.4; font-weight: 600; }
+.compo-c6f80b3b .suite img { width: clamp(4rem,8vw,6rem); aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 3px solid white; outline: 2px solid #24519a; flex-shrink: 0; }
+.compo-c6f80b3b .suite span { min-width: 0; }
+.compo-c6f80b3b .suite a:focus-visible { outline: 3px solid #123e87; outline-offset: 7px; }
+.compo-c6f80b3b .suite a:hover { text-decoration-thickness: 2px; }
+@media(prefers-reduced-motion:no-preference) { .compo-c6f80b3b .suite img { transition: transform .45s ease; }
+.compo-c6f80b3b .suite a:is(:hover,:focus-visible) img { transform: rotate(9deg); } }
+@media (prefers-reduced-motion: reduce) { .compo-c6f80b3b, .compo-c6f80b3b *, .compo-c6f80b3b *::before, .compo-c6f80b3b *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
@@ -115,7 +117,7 @@
 </div>
 </header>
 <main>
-<section class="compo compo-f10c81b8" id="a-table">
+<section class="compo compo-14d38e78" id="a-table">
 <div class="nappe"><img class="lin" src="images/lin-blanc.svg" alt="Lin blanc" width="1280" height="857"><div class="dresse"><div class="place"><div class="serviette" aria-hidden="true"><div></div></div><svg class="fourchette" viewBox="0 0 48 340" aria-hidden="true"><g fill="#d0d9de" stroke="#36516b" stroke-width="2" stroke-linejoin="round"><path d="M6 4Q0 64 9 79L19 92L14 310Q13 334 24 335Q35 334 34 310L29 92L39 79Q48 64 42 4L38 4L35 65L30 65L29 4L25 4L23 65L18 65L16 4L12 4L11 65L8 65L9 4Z"></path></g><path d="M23 107L21 314" stroke="white" stroke-width="3" stroke-linecap="round"></path></svg><svg class="couteau" viewBox="0 0 45 340" aria-hidden="true"><path d="M29 4Q4 21 5 137Q5 150 19 151L15 313Q15 335 27 335Q39 335 37 311L34 6Z" fill="#d9e2e5" stroke="#36516b" stroke-width="2"></path><path d="M28 18L25 138M25 164L23 315" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"></path></svg><svg class="verre" viewBox="0 0 160 160" aria-hidden="true"><circle cx="82" cy="85" r="68" fill="#204873" opacity=".09"></circle><circle cx="78" cy="76" r="69" fill="#dcecf2" fill-opacity=".6" stroke="#6b9cb4" stroke-width="2"></circle><circle cx="78" cy="76" r="61" fill="none" stroke="#fff" stroke-width="4"></circle><circle cx="78" cy="76" r="39" fill="#c6e5ef" fill-opacity=".55" stroke="#6390ad" stroke-width="1.5"></circle><path d="M29 86Q22 42 67 28M111 118Q139 95 130 69" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"></path><path d="M42 102Q52 120 77 121" fill="none" stroke="#6390ad" stroke-width="2"></path></svg><div class="porcelaine"><svg class="peinture" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="295" fill="#fffef9" stroke="#123c8c" stroke-width="5"></circle><circle cx="300" cy="300" r="282" fill="none" stroke="#17479b" stroke-width="2"></circle><circle cx="300" cy="300" r="269" fill="none" stroke="#164797" stroke-width="7" stroke-dasharray="2 13" stroke-linecap="round"></circle><circle cx="300" cy="300" r="226" fill="none" stroke="#17479b" stroke-width="3"></circle><circle cx="300" cy="300" r="214" fill="#fcfbf4" stroke="#b2c8e2" stroke-width="2"></circle><g fill="#164797"><path d="M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z"></path><path d="M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z" transform="rotate(45 300 300)"></path><path d="M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z" transform="rotate(90 300 300)"></path><path d="M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z" transform="rotate(135 300 300)"></path><path d="M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z" transform="rotate(180 300 300)"></path><path d="M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z" transform="rotate(225 300 300)"></path><path d="M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z" transform="rotate(270 300 300)"></path><path d="M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z" transform="rotate(315 300 300)"></path></g><g fill="none" stroke="#164797" stroke-width="3" stroke-linecap="round"><path d="M335 49Q386 49 431 84Q402 96 389 70Q405 62 413 81M265 49Q214 49 169 84Q198 96 211 70Q195 62 187 81"></path><path d="M335 49Q386 49 431 84Q402 96 389 70Q405 62 413 81M265 49Q214 49 169 84Q198 96 211 70Q195 62 187 81" transform="rotate(90 300 300)"></path><path d="M335 49Q386 49 431 84Q402 96 389 70Q405 62 413 81M265 49Q214 49 169 84Q198 96 211 70Q195 62 187 81" transform="rotate(180 300 300)"></path><path d="M335 49Q386 49 431 84Q402 96 389 70Q405 62 413 81M265 49Q214 49 169 84Q198 96 211 70Q195 62 187 81" transform="rotate(270 300 300)"></path></g><g fill="#bd3826"><circle cx="300" cy="48" r="6"></circle><circle cx="552" cy="300" r="6"></circle><circle cx="300" cy="552" r="6"></circle><circle cx="48" cy="300" r="6"></circle></g><path d="M259 402Q291 420 319 402Q337 391 346 399Q318 434 259 402Z" fill="#b63424"></path><path d="M343 399Q346 389 359 390" fill="none" stroke="#17479b" stroke-width="5" stroke-linecap="round"></path></svg><h1>Le Lieutades<span>à Gentilly</span></h1></div></div><div class="invitation"><p>Un restaurant portugais à Gentilly pour se retrouver autour d’une même table.</p><div class="liens"><a class="btn" href="reservation.html">Préparer ma réservation</a><a class="decouvrir" href="table-portugaise.html">À table au Portugal</a></div><p class="precision">Le numéro du restaurant reste à confirmer.</p></div></div></div>
 </section>
 
@@ -123,7 +125,12 @@
 <div class="partage"><div class="mots"><h2>On se passe le pain ?</h2><p>Au Portugal, le pain accompagne le repas et entre aussi dans la composition de certains plats.</p><p>Dans l’Alentejo, l’açorda associe notamment du pain, de l’ail, de la coriandre et de l’huile d’olive. Le bouillon chaud assouplit la mie.</p><a href="table-portugaise.html">Découvrir la table portugaise</a></div><figure><img src="images/pain-partage.svg" alt="Une main tient une miche ronde à la croûte farinée" width="1280" height="853" loading="lazy"><svg viewBox="0 0 240 110" aria-hidden="true"><path d="M5 90Q58 28 121 48T233 18M47 57Q23 18 6 41Q27 63 47 57M100 43Q79 4 57 17Q71 42 100 43M153 53Q184 87 203 66Q181 44 153 53M193 39Q206 7 229 10Q222 35 193 39" fill="none" stroke="#fffdf4" stroke-width="4" stroke-linecap="round"></path></svg></figure></div>
 </section>
 
-<section class="section" id="mots-portugais"><div class="wrap">
+<section class="section" id="avant-de-venir"><div class="wrap">
+<div class="section-head"><h2>Avant de venir à Gentilly</h2></div>
+<div class="questions"><details><summary>Les plats évoqués sont-ils servis au Lieutades ?</summary><p>Ces exemples présentent la cuisine portugaise. Nous ne disposons pas de la carte du restaurant pour confirmer les plats proposés.</p></details><details><summary>Où se trouve le restaurant ?</summary><p>Le Lieutades se trouve à Gentilly. L’adresse précise reste à vérifier avant de préparer votre trajet.</p></details><details><summary>Comment connaître les horaires ?</summary><p>Les horaires ne sont pas confirmés. Vérifiez le jour et l’heure du service auprès du restaurant avant de vous déplacer.</p></details><details><summary>Puis-je réserver depuis cette page ?</summary><p>Non. Cette maquette ne transmet aucune réservation. Le numéro de téléphone du restaurant reste à confirmer.</p></details></div>
+</div></section>
+
+<section class="section alt" id="mots-portugais"><div class="wrap">
 <div class="section-head"><h2>Quelques mots pour lire une carte</h2><p>Ces mots portugais donnent des repères pour choisir un plat. Ils ne constituent pas la carte du Lieutades.</p></div>
 <ul class="rows">
 <li><h3>Bacalhau</h3><p>La morue, souvent conservée dans le sel puis dessalée avant la cuisson.</p></li>
@@ -141,14 +148,9 @@
 <div class="split"><figure><img src="images/faience-bleue.svg" alt="Faience bleue" width="1280" height="850" loading="lazy"></figure><div><h2>Le bleu des azulejos</h2><p>Au Portugal, les azulejos habillent les façades, les gares et les intérieurs. Ces carreaux de céramique peints se lisent parfois comme une grande image.</p><p>Sur cette table illustrée, leurs motifs bleus quittent le mur pour faire le tour de l’assiette.</p></div></div>
 </div></section>
 
-<section class="compo compo-68ff9554" id="pascoa">
-<div class="fete"><div class="recit"><h2>À Pâques, le folar</h2><p>Au Portugal, le folar prend des formes différentes selon les régions. Certaines versions sont salées, d’autres parfumées à la cannelle ou à l’anis.</p><p>Dans une version sucrée, des bandes de pâte maintiennent un œuf entier sur le pain avant la cuisson.</p></div><figure><img src="images/assiette-peinte.svg" alt="Œufs décorés de couleurs pastel et de touches dorées pour Pâques" width="853" height="1280" loading="lazy"><p>Les œufs peints évoquent ici la fête. Dans le folar traditionnel, l’œuf garde sa coquille.</p></figure></div>
+<section class="compo compo-c6f80b3b" id="pascoa">
+<div class="suite"><a href="table-portugaise.html#pascoa"><img src="images/assiette-peinte.svg" alt="Assiette peinte" width="853" height="1280" loading="lazy"><span>Découvrir le folar de Pâques</span></a></div>
 </section>
-
-<section class="section" id="avant-de-venir"><div class="wrap">
-<div class="section-head"><h2>Avant de venir à Gentilly</h2></div>
-<div class="questions"><details><summary>Les plats évoqués sont-ils servis au Lieutades ?</summary><p>Ces exemples présentent la cuisine portugaise. Nous ne disposons pas de la carte du restaurant pour confirmer les plats proposés.</p></details><details><summary>Où se trouve le restaurant ?</summary><p>Le Lieutades se trouve à Gentilly. L’adresse précise reste à vérifier avant de préparer votre trajet.</p></details><details><summary>Comment connaître les horaires ?</summary><p>Les horaires ne sont pas confirmés. Vérifiez le jour et l’heure du service auprès du restaurant avant de vous déplacer.</p></details><details><summary>Puis-je réserver depuis cette page ?</summary><p>Non. Cette maquette ne transmet aucune réservation. Le numéro de téléphone du restaurant reste à confirmer.</p></details></div>
-</div></section>
 
 <section class="cta"><div class="wrap"><h2>Une table à Gentilly</h2><p>Pour préparer votre appel, choisissez le jour, l’heure souhaitée et le nombre de personnes. Le numéro du Lieutades n’est pas encore disponible sur cette maquette.</p><a class="btn" href="reservation.html">Voir les informations de réservation</a></div></section>
 </main>
