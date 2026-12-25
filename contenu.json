@@ -1,0 +1,241 @@
+{
+ "version": 1,
+ "plan": {
+  "name": "lieutades-test",
+  "design": "Une table portugaise vue du dessus se dresse au fil du défilement, sur une nappe blanche bordée de bleu cobalt.\nUne grande assiette peinte à la main accueille le nom du restaurant, puis les couverts, le verre et la serviette prennent place autour d’elle.\nDes illustrations originales inspirées de la faïence portugaise, des titres francs et quelques touches de rouge piment donnent le ton.\nLa réservation reste visible dès l’ouverture, sans attendre la fin des animations.",
+  "pages": [
+   {
+    "file": "index.html",
+    "title": "Accueil",
+    "purpose": "Une grande table illustrée et animée présente Le Lieutades, restaurant portugais à Gentilly, puis invite à découvrir la culture de la table portugaise ou à accéder directement à la réservation."
+   },
+   {
+    "file": "table-portugaise.html",
+    "title": "À table au Portugal",
+    "purpose": "Un récit illustré en chapitres explore les gestes du partage, la faïence peinte, le pain, l’huile d’olive et les traditions culinaires portugaises, en distinguant clairement ces évocations culturelles de la carte du restaurant, qui n’est pas disponible."
+   },
+   {
+    "file": "reservation.html",
+    "title": "Réserver et venir",
+    "purpose": "Une fiche pratique inspirée d’une serviette dépliée rassemble les emplacements vides du téléphone, de l’adresse et des horaires, avec la ville connue et une explication claire de l’indisponibilité de l’appel dans cette maquette."
+   }
+  ],
+  "backend": "",
+  "direction": "franc",
+  "accent": "",
+  "audience": "Le public supposé est constitué des habitants de Gentilly et des environs qui choisissent un restaurant pour partager un repas. Ils cherchent d’abord à reconnaître la cuisine proposée et à savoir comment réserver. Leur principal frein est l’absence de coordonnées et d’informations pratiques vérifiées. La priorité est donc de présenter la cuisine portugaise et de rendre immédiatement accessible la réservation par téléphone, sans simuler un appel possible.",
+  "palette": {
+   "sombre": "#102E49",
+   "accent": "#164AA5",
+   "clair": "#FFFFFF",
+   "neutre": "#E4EDF5"
+  },
+  "signature": "carreau",
+  "experience": "Dès l’arrivée, le visiteur découvre une assiette de faïence portant le nom du Lieutades et voit la table se dresser doucement autour d’elle en faisant défiler la page. Le motif peint sur son bord accompagne ensuite la découverte de l’univers portugais et encadre les informations de réservation, avec une composition immédiatement complète si les animations sont désactivées.",
+  "identite": {
+   "nom": "Le Lieutades",
+   "nom_court": "Le Lieutades",
+   "bandeau": "Maquette non officielle du restaurant Le Lieutades.",
+   "action": {
+    "texte": "Réserver une table",
+    "lien": "reservation.html"
+   },
+   "maquette": true,
+   "bouton": "cadre"
+  }
+ },
+ "blocs": {
+  "index.html": {
+   "file": "index.html",
+   "titre": "Le Lieutades — Restaurant portugais à Gentilly",
+   "description": "Découvrez Le Lieutades, restaurant portugais à Gentilly, explorez les traditions de la table portugaise et préparez votre visite.",
+   "sections": [
+    {
+     "type": "scene",
+     "ancre": "a-table",
+     "html": "<div class=\"nappe\"><img class=\"lin\" data-photo=\"lin-blanc\" alt=\"\"><div class=\"dresse\"><div class=\"place\"><div class=\"serviette\" aria-hidden=\"true\"><div></div></div><svg class=\"fourchette\" viewBox=\"0 0 48 340\" aria-hidden=\"true\"><g fill=\"#d0d9de\" stroke=\"#36516b\" stroke-width=\"2\" stroke-linejoin=\"round\"><path d=\"M6 4Q0 64 9 79L19 92L14 310Q13 334 24 335Q35 334 34 310L29 92L39 79Q48 64 42 4L38 4L35 65L30 65L29 4L25 4L23 65L18 65L16 4L12 4L11 65L8 65L9 4Z\"/></g><path d=\"M23 107L21 314\" stroke=\"white\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg><svg class=\"couteau\" viewBox=\"0 0 45 340\" aria-hidden=\"true\"><path d=\"M29 4Q4 21 5 137Q5 150 19 151L15 313Q15 335 27 335Q39 335 37 311L34 6Z\" fill=\"#d9e2e5\" stroke=\"#36516b\" stroke-width=\"2\"/><path d=\"M28 18L25 138M25 164L23 315\" fill=\"none\" stroke=\"white\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg><svg class=\"verre\" viewBox=\"0 0 160 160\" aria-hidden=\"true\"><circle cx=\"82\" cy=\"85\" r=\"68\" fill=\"#204873\" opacity=\".09\"/><circle cx=\"78\" cy=\"76\" r=\"69\" fill=\"#dcecf2\" fill-opacity=\".6\" stroke=\"#6b9cb4\" stroke-width=\"2\"/><circle cx=\"78\" cy=\"76\" r=\"61\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"78\" cy=\"76\" r=\"39\" fill=\"#c6e5ef\" fill-opacity=\".55\" stroke=\"#6390ad\" stroke-width=\"1.5\"/><path d=\"M29 86Q22 42 67 28M111 118Q139 95 130 69\" fill=\"none\" stroke=\"#fff\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M42 102Q52 120 77 121\" fill=\"none\" stroke=\"#6390ad\" stroke-width=\"2\"/></svg><div class=\"porcelaine\"><svg class=\"peinture\" viewBox=\"0 0 600 600\" aria-hidden=\"true\"><circle cx=\"300\" cy=\"300\" r=\"295\" fill=\"#fffef9\" stroke=\"#123c8c\" stroke-width=\"5\"/><circle cx=\"300\" cy=\"300\" r=\"282\" fill=\"none\" stroke=\"#17479b\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"300\" r=\"269\" fill=\"none\" stroke=\"#164797\" stroke-width=\"7\" stroke-dasharray=\"2 13\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"300\" r=\"226\" fill=\"none\" stroke=\"#17479b\" stroke-width=\"3\"/><circle cx=\"300\" cy=\"300\" r=\"214\" fill=\"#fcfbf4\" stroke=\"#b2c8e2\" stroke-width=\"2\"/><g fill=\"#164797\"><path d=\"M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z\"/><path d=\"M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z\" transform=\"rotate(45 300 300)\"/><path d=\"M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z\" transform=\"rotate(90 300 300)\"/><path d=\"M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z\" transform=\"rotate(135 300 300)\"/><path d=\"M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z\" transform=\"rotate(180 300 300)\"/><path d=\"M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z\" transform=\"rotate(225 300 300)\"/><path d=\"M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z\" transform=\"rotate(270 300 300)\"/><path d=\"M300 72Q261 48 270 30Q292 26 300 58Q311 26 331 31Q339 49 300 72ZM300 72Q280 44 300 19Q320 44 300 72Z\" transform=\"rotate(315 300 300)\"/></g><g fill=\"none\" stroke=\"#164797\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M335 49Q386 49 431 84Q402 96 389 70Q405 62 413 81M265 49Q214 49 169 84Q198 96 211 70Q195 62 187 81\"/><path d=\"M335 49Q386 49 431 84Q402 96 389 70Q405 62 413 81M265 49Q214 49 169 84Q198 96 211 70Q195 62 187 81\" transform=\"rotate(90 300 300)\"/><path d=\"M335 49Q386 49 431 84Q402 96 389 70Q405 62 413 81M265 49Q214 49 169 84Q198 96 211 70Q195 62 187 81\" transform=\"rotate(180 300 300)\"/><path d=\"M335 49Q386 49 431 84Q402 96 389 70Q405 62 413 81M265 49Q214 49 169 84Q198 96 211 70Q195 62 187 81\" transform=\"rotate(270 300 300)\"/></g><g fill=\"#bd3826\"><circle cx=\"300\" cy=\"48\" r=\"6\"/><circle cx=\"552\" cy=\"300\" r=\"6\"/><circle cx=\"300\" cy=\"552\" r=\"6\"/><circle cx=\"48\" cy=\"300\" r=\"6\"/></g><path d=\"M259 402Q291 420 319 402Q337 391 346 399Q318 434 259 402Z\" fill=\"#b63424\"/><path d=\"M343 399Q346 389 359 390\" fill=\"none\" stroke=\"#17479b\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg><h1>Le Lieutades<span>à Gentilly</span></h1></div></div><div class=\"invitation\"><p>Un restaurant portugais à Gentilly pour se retrouver autour d’une même table.</p><div class=\"liens\"><a class=\"btn\" href=\"reservation.html\">Préparer ma réservation</a><a class=\"decouvrir\" href=\"table-portugaise.html\">À table au Portugal</a></div><p class=\"precision\">Le numéro du restaurant reste à confirmer.</p></div></div></div>",
+     "css": "&{position:relative;overflow:clip;background:#f9f8f3;color:#113875}.nappe{position:relative;isolation:isolate;padding:clamp(2rem,5vw,5rem) 1rem 2.5rem;border-inline:clamp(5px,1vw,17px) double #17479b}.lin{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.24;z-index:-1}.dresse{max-width:90rem;margin:auto;display:grid;align-items:center;justify-items:center;gap:1.7rem}.place{position:relative;width:min(100%,42rem);aspect-ratio:1.16;container-type:inline-size}.porcelaine{width:76%;aspect-ratio:1;position:absolute;left:12%;top:6%;display:grid;place-items:center;border-radius:50%;box-shadow:0 1.3rem 2rem -1.1rem #193a6359,0 .3rem .5rem #17345a22}.peinture{position:absolute;inset:0;width:100%;height:100%}.porcelaine h1{position:relative;z-index:1;font-family:var(--titre);font-size:9cqw;font-weight:500;line-height:.98;letter-spacing:-.055em;text-align:center;color:#113875;margin:0;max-width:70%;text-wrap:balance}.porcelaine h1 span{display:block;font-family:var(--corps);font-size:3.5cqw;font-weight:500;letter-spacing:.02em;margin-top:.8em}.fourchette,.couteau,.verre,.serviette{position:absolute;filter:drop-shadow(2px 5px 3px #17345a28)}.fourchette{width:7%;left:2%;top:26%}.couteau{width:6.5%;right:2%;top:26%}.verre{width:18%;right:0;top:-3%}.serviette{width:18%;height:64%;left:-4%;top:23%;background:repeating-linear-gradient(90deg,#ad3026 0 3px,#c23b2c 3px 6px);clip-path:polygon(0 4%,90% 0,100% 97%,8% 100%);rotate:-7deg}.serviette div{position:absolute;inset:6% 10%;border-block:3px double #f5d3b8}.invitation{text-align:center;max-width:29rem}.invitation p{font-size:clamp(1.15rem,2.4vw,2rem);line-height:1.28;margin:0 auto 1.4rem;text-wrap:balance;color:#143668}.liens{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem 1.6rem}.liens .btn{background:#a92d21;color:white;border-color:#a92d21;padding:.95rem 1.35rem}.decouvrir{color:#113875;font-weight:600;text-decoration:underline;text-underline-offset:.3em;padding:.65rem 0}.invitation .precision{font-size:.91rem;line-height:1.5;margin:1rem 0 0;color:#40566e}@media(min-width:52rem){.nappe{padding:clamp(3rem,6vw,7rem) 5vw}.dresse{grid-template-columns:minmax(0,1.65fr) minmax(17rem,1fr);gap:4vw;min-height:62svh}.place{width:100%;max-width:53rem}.invitation{text-align:left}.invitation p{margin-inline:0}.liens{justify-content:flex-start;align-items:flex-start;flex-direction:column}.porcelaine h1{font-size:8.6cqw}}@media(prefers-reduced-motion:no-preference){.peinture{animation:faiencePose 1.15s cubic-bezier(.2,.7,.2,1) both}@keyframes faiencePose{from{transform:rotate(-17deg) scale(.91)}to{transform:rotate(0) scale(1)}}@supports(animation-timeline:scroll()){.fourchette,.couteau,.verre,.serviette{animation-timing-function:linear;animation-fill-mode:both;animation-timeline:scroll(root block);animation-duration:auto}.serviette{animation-name:lingePose;animation-range:0 12vh}.fourchette{animation-name:fourchettePose;animation-range:0 17vh}.couteau{animation-name:couteauPose;animation-range:0 20vh}.verre{animation-name:verrePose;animation-range:0 23vh}@keyframes lingePose{from{transform:translate(-24%,8%) rotate(-8deg)}to{transform:none}}@keyframes fourchettePose{from{transform:translate(-62%,12%) rotate(-8deg)}to{transform:none}}@keyframes couteauPose{from{transform:translate(58%,14%) rotate(7deg)}to{transform:none}}@keyframes verrePose{from{transform:translate(17%,-16%) scale(.86)}to{transform:none}}}}"
+    },
+    {
+     "type": "scene",
+     "ancre": "pain",
+     "html": "<div class=\"partage\"><div class=\"mots\"><h2>On se passe le pain ?</h2><p>Au Portugal, le pain accompagne le repas et entre aussi dans la composition de certains plats.</p><p>Dans l’Alentejo, l’açorda associe notamment du pain, de l’ail, de la coriandre et de l’huile d’olive. Le bouillon chaud assouplit la mie.</p><a href=\"table-portugaise.html\">Découvrir la table portugaise</a></div><figure><img data-photo=\"pain-partage\" alt=\"Une main tient une miche ronde à la croûte farinée.\"><svg viewBox=\"0 0 240 110\" aria-hidden=\"true\"><path d=\"M5 90Q58 28 121 48T233 18M47 57Q23 18 6 41Q27 63 47 57M100 43Q79 4 57 17Q71 42 100 43M153 53Q184 87 203 66Q181 44 153 53M193 39Q206 7 229 10Q222 35 193 39\" fill=\"none\" stroke=\"#fffdf4\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg></figure></div>",
+     "css": "&{background:#133d88;color:#fffdf5;overflow:hidden}.partage{display:grid;max-width:100rem;margin:auto;padding:4.5rem 6vw 5rem;gap:2.5rem;align-items:center}.mots{max-width:33rem;position:relative;z-index:1}.mots h2{font-family:var(--titre);font-size:clamp(3.2rem,7vw,7.2rem);font-weight:500;line-height:.98;letter-spacing:-.045em;margin:0 0 1.8rem;color:inherit;text-wrap:balance}.mots p{font-size:clamp(1rem,1.4vw,1.24rem);line-height:1.65;margin:0 0 1rem;color:inherit}.mots a{color:inherit;display:inline-block;padding:.8rem 0;text-decoration:underline;text-underline-offset:.35em;font-weight:600}.partage figure{margin:0;position:relative}.partage img{width:100%;display:block;aspect-ratio:1.18;object-fit:cover;border-radius:50% 50% 48% 52%}.partage svg{position:absolute;width:48%;bottom:-7%;left:-5%;rotate:-13deg}@media(min-width:52rem){.partage{grid-template-columns: .9fr 1.1fr;padding-block:7rem;gap:5vw}.partage figure{margin-right:-7vw}.partage img{aspect-ratio:1.08}.mots h2{max-width:8.5ch}}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.partage svg{animation:rameau linear both;animation-timeline:view();animation-range:entry 0% entry 95%}@keyframes rameau{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}}}"
+    },
+    {
+     "type": "lignes",
+     "ancre": "mots-portugais",
+     "titre": "Quelques mots pour lire une carte",
+     "texte": "Ces mots portugais donnent des repères pour choisir un plat. Ils ne constituent pas la carte du Lieutades.",
+     "elements": [
+      {
+       "titre": "Bacalhau",
+       "texte": "La morue, souvent conservée dans le sel puis dessalée avant la cuisson."
+      },
+      {
+       "titre": "Grelhado",
+       "texte": "Un poisson ou une viande grillée. Sur une carte, « peixe grelhado » désigne du poisson grillé."
+      },
+      {
+       "titre": "Arroz",
+       "texte": "Le riz. Dans un arroz de marisco, il cuit avec les fruits de mer et leur bouillon."
+      },
+      {
+       "titre": "Sobremesa",
+       "texte": "Le dessert. C’est le mot à chercher si vous voulez terminer le repas sur une note sucrée."
+      }
+     ]
+    },
+    {
+     "type": "scene",
+     "ancre": "azeite",
+     "html": "<div class=\"huile\"><figure><img data-photo=\"huile-olive\" alt=\"Tomates coupées en deux, rôties avec des herbes et de l’huile d’olive.\"></figure><div class=\"goutte\"><svg viewBox=\"0 0 120 160\" aria-hidden=\"true\"><path d=\"M60 5C52 36 10 73 10 106A50 50 0 0 0 110 106C110 73 68 36 60 5Z\" fill=\"#d9a83c\"/><path d=\"M34 92Q21 123 52 134\" fill=\"none\" stroke=\"#fff3bd\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg><h2>Azeite</h2><p>En portugais, l’huile d’olive a son propre mot.</p><p>Un filet sur des tomates encore chaudes, et le jus se mêle à l’huile au fond du plat. C’est là que le dernier morceau de pain trouve sa place.</p></div></div>",
+     "css": "&{background:#f3e9d7;color:#172f52;overflow:clip}.huile{max-width:110rem;margin:auto;position:relative;display:grid;gap:0;padding-bottom:4.5rem}.huile figure{margin:0;width:90%;height:clamp(23rem,72vw,43rem);overflow:hidden}.huile img{width:100%;height:100%;object-fit:cover;object-position:50% 48%}.goutte{position:relative;z-index:1;margin:-3rem 6vw 0;background:#f3e9d7;padding:1.7rem 1rem 0}.goutte svg{width:clamp(3rem,6vw,6rem);position:absolute;right:5%;top:-3rem;rotate:13deg}.goutte h2{font-family:var(--titre);font-size:clamp(4.7rem,15vw,14.8rem);font-weight:500;line-height:.97;letter-spacing:-.06em;color:#a82e20;margin:0 0 1.8rem}.goutte p{font-size:clamp(1.05rem,1.5vw,1.34rem);max-width:32rem;line-height:1.6;margin:0 0 1rem;color:inherit}.goutte p:first-of-type{font-weight:600}@media(min-width:52rem){.huile{grid-template-columns:48% 52%;align-items:center;padding:6rem 5vw}.huile figure{width:100%;height:min(64vw,48rem)}.goutte{margin:0 0 0 -4vw;padding:3.5rem 2rem 2.5rem 4vw}.goutte svg{right:17%;top:-4rem}.goutte h2{margin-left:-8vw;color:#a82e20;background:#f3e9d7;width:fit-content;padding:.04em .15em .09em 0}}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.goutte svg{animation:huileTombe linear both;animation-timeline:view();animation-range:entry 0% cover 40%}@keyframes huileTombe{from{transform:translateY(-65%) rotate(-17deg)}to{transform:none}}}}"
+    },
+    {
+     "type": "texte_photo",
+     "ancre": "azulejos",
+     "titre": "Le bleu des azulejos",
+     "texte": "Au Portugal, les azulejos habillent les façades, les gares et les intérieurs. Ces carreaux de céramique peints se lisent parfois comme une grande image.\nSur cette table illustrée, leurs motifs bleus quittent le mur pour faire le tour de l’assiette.",
+     "photo": "faience-bleue",
+     "biblio": [
+      "lens"
+     ]
+    },
+    {
+     "type": "scene",
+     "ancre": "pascoa",
+     "html": "<div class=\"fete\"><div class=\"recit\"><h2>À Pâques, le folar</h2><p>Au Portugal, le folar prend des formes différentes selon les régions. Certaines versions sont salées, d’autres parfumées à la cannelle ou à l’anis.</p><p>Dans une version sucrée, des bandes de pâte maintiennent un œuf entier sur le pain avant la cuisson.</p></div><figure><img data-photo=\"assiette-peinte\" alt=\"Œufs décorés de couleurs pastel et de touches dorées pour Pâques.\"><p>Les œufs peints évoquent ici la fête. Dans le folar traditionnel, l’œuf garde sa coquille.</p></figure></div>",
+     "css": "&{background:#f4f7fc;color:#173967}.fete{display:grid;gap:2.3rem;max-width:76rem;margin:auto;padding:4.5rem 7vw;align-items:center}.recit{max-width:34rem}.recit h2{font-family:var(--titre);font-size:clamp(2.8rem,5.7vw,5.6rem);line-height:1.03;letter-spacing:-.04em;font-weight:500;margin:0 0 1.6rem;color:#123e87}.recit p{font-size:clamp(1rem,1.4vw,1.2rem);line-height:1.65;margin:0 0 1rem;color:inherit}.fete figure{width:min(100%,22rem);margin:0 auto}.fete img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:49% 51% 46% 54% / 56% 56% 44% 44%;border:6px solid #fff;outline:2px solid #24519a}.fete figure p{font-size:.94rem;line-height:1.5;margin:1.2rem 0 0;color:#405779}@media(min-width:52rem){.fete{grid-template-columns:1.3fr .85fr;gap:8vw;padding-block:6rem}.fete figure{rotate:3deg}.fete figure p{rotate:-3deg}}"
+    },
+    {
+     "type": "questions",
+     "ancre": "avant-de-venir",
+     "titre": "Avant de venir à Gentilly",
+     "elements": [
+      {
+       "question": "Les plats évoqués sont-ils servis au Lieutades ?",
+       "reponse": "Ces exemples présentent la cuisine portugaise. Nous ne disposons pas de la carte du restaurant pour confirmer les plats proposés."
+      },
+      {
+       "question": "Où se trouve le restaurant ?",
+       "reponse": "Le Lieutades se trouve à Gentilly. L’adresse précise reste à vérifier avant de préparer votre trajet."
+      },
+      {
+       "question": "Comment connaître les horaires ?",
+       "reponse": "Les horaires ne sont pas confirmés. Vérifiez le jour et l’heure du service auprès du restaurant avant de vous déplacer."
+      },
+      {
+       "question": "Puis-je réserver depuis cette page ?",
+       "reponse": "Non. Cette maquette ne transmet aucune réservation. Le numéro de téléphone du restaurant reste à confirmer."
+      }
+     ]
+    },
+    {
+     "type": "appel",
+     "ancre": "reservation",
+     "titre": "Une table à Gentilly",
+     "texte": "Pour préparer votre appel, choisissez le jour, l’heure souhaitée et le nombre de personnes. Le numéro du Lieutades n’est pas encore disponible sur cette maquette.",
+     "action": {
+      "texte": "Voir les informations de réservation",
+      "lien": "reservation.html"
+     }
+    }
+   ]
+  },
+  "table-portugaise.html": {
+   "file": "table-portugaise.html",
+   "titre": "À table au Portugal | Le Lieutades à Gentilly",
+   "description": "Du pain partagé à la faïence peinte, découvrez les gestes et les traditions de la table portugaise dans cette maquette du Lieutades à Gentilly.",
+   "sections": [
+    {
+     "type": "entete",
+     "titre": "À table au Portugal",
+     "texte": "Ce récit illustré explore les traditions portugaises. La carte du Lieutades n’est pas disponible dans cette maquette."
+    },
+    {
+     "type": "scene",
+     "ancre": "partage",
+     "html": "<div class=\"table\"><div class=\"recit\"><h2>Le plat passe de main en main</h2><p>La première assiette se remplit. Puis le plat traverse la table, jusqu’à la personne assise tout au bout.</p><p>Au Portugal, on appelle <span lang=\"pt\">travessa</span> ce grand plat de service que l’on pose entre les convives.</p></div><figure><svg viewBox=\"0 0 620 470\" role=\"img\" aria-label=\"Grand plat ovale en faïence blanche, décoré de feuilles cobalt et de petites fleurs rouges\"><g class=\"plat\"><ellipse cx=\"310\" cy=\"241\" rx=\"294\" ry=\"207\" fill=\"#071b59\" opacity=\".18\"/><ellipse cx=\"310\" cy=\"229\" rx=\"293\" ry=\"207\" fill=\"#fffdf5\" stroke=\"#123e9c\" stroke-width=\"8\"/><ellipse cx=\"310\" cy=\"229\" rx=\"279\" ry=\"194\" fill=\"none\" stroke=\"#123e9c\" stroke-width=\"2\"/><ellipse cx=\"310\" cy=\"229\" rx=\"224\" ry=\"146\" fill=\"#f1f4f9\" stroke=\"#123e9c\" stroke-width=\"3\"/><ellipse cx=\"310\" cy=\"229\" rx=\"211\" ry=\"134\" fill=\"#fffdf7\" stroke=\"#9ab5dd\" stroke-width=\"2\"/><g fill=\"none\" stroke=\"#1746a4\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M99 113 Q147 67 207 57 T310 48 T413 57 T521 113\"/><path d=\"M99 345 Q147 391 207 401 T310 410 T413 401 T521 345\"/><path d=\"M70 144 Q23 229 70 314 M550 144 Q597 229 550 314\"/></g><g fill=\"#16459f\"><path d=\"M125 93Q116 62 162 66Q154 89 125 93 M162 71Q188 92 209 57Q183 54 162 71 M215 56Q225 26 258 43Q247 60 215 56 M272 48Q290 74 306 46Q289 36 272 48 M347 48Q341 23 373 45Q367 61 347 48 M391 54Q410 85 436 62Q418 46 391 54 M453 73Q479 58 497 92Q472 99 453 73\"/><path d=\"M125 365Q116 396 162 392Q154 369 125 365 M162 387Q188 366 209 401Q183 404 162 387 M215 402Q225 432 258 415Q247 398 215 402 M272 410Q290 384 306 412Q289 422 272 410 M347 410Q341 435 373 413Q367 397 347 410 M391 404Q410 373 436 396Q418 412 391 404 M453 385Q479 400 497 366Q472 359 453 385\"/><path d=\"M54 180Q83 167 64 147Q45 151 54 180 M47 215Q72 194 43 190Q29 207 47 215 M48 243Q69 256 47 276Q32 262 48 243 M56 285Q84 294 68 314Q49 309 56 285 M566 180Q537 167 556 147Q575 151 566 180 M573 215Q548 194 577 190Q591 207 573 215 M572 243Q551 256 573 276Q588 262 572 243 M564 285Q536 294 552 314Q571 309 564 285\"/></g><g fill=\"#c43d29\"><circle cx=\"91\" cy=\"125\" r=\"7\"/><circle cx=\"529\" cy=\"125\" r=\"7\"/><circle cx=\"91\" cy=\"333\" r=\"7\"/><circle cx=\"529\" cy=\"333\" r=\"7\"/><circle cx=\"325\" cy=\"47\" r=\"6\"/><circle cx=\"325\" cy=\"411\" r=\"6\"/></g><g transform=\"translate(310 229)\"><g fill=\"none\" stroke=\"#18469f\" stroke-width=\"3\"><path d=\"M0 0C-70-54-79 10-119-7M0 0C70 54 79-10 119 7M0 0Q-18 36-60 49M0 0Q18-36 60-49\"/></g><g fill=\"#1746a4\"><path d=\"M-43-21Q-72-64-93-31Q-79-8-43-21M-74-13Q-91 20-119 3Q-112-17-74-13M43 21Q72 64 93 31Q79 8 43 21M74 13Q91-20 119-3Q112 17 74 13M-32 34Q-23 70-63 55Q-60 33-32 34M32-34Q23-70 63-55Q60-33 32-34\"/><path d=\"M0-8C-29-30-4-48 0-27C9-52 30-31 8-8C40-19 43 11 12 7C33 32 8 42 0 15C-13 42-34 27-12 7C-45 14-34-20 0-8Z\"/></g><circle r=\"9\" fill=\"#c43d29\"/></g></g></svg></figure></div>",
+     "css": "&{background:#e6edf9;overflow:clip;color:#112e65}.table{max-width:96rem;margin:auto;padding:clamp(3rem,7vw,8rem) 6%;display:grid;align-items:center;gap:2rem}.recit{max-width:31rem}.recit h2{font-family:var(--titre);font-size:clamp(2.6rem,5.8vw,6.3rem);line-height:1.02;letter-spacing:-.045em;color:#103b91;margin:0 0 1.5rem;text-wrap:balance}.recit p{font-size:clamp(1.05rem,1.35vw,1.3rem);line-height:1.6;margin:.9rem 0}.recit span{color:#9f321e;font-style:italic}figure{margin:0 -6%;transform:rotate(-9deg)}svg{display:block;width:100%;height:auto}.plat{transform-origin:center;transform-box:fill-box}@media(min-width:52rem){.table{grid-template-columns:5fr 7fr;gap:4vw}figure{margin:0 -14% 0 -3%}}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.plat{animation:passer linear both;animation-timeline:view();animation-range:entry 0% cover 48%}}}@keyframes passer{from{transform:translateX(32%) rotate(13deg)}to{transform:translateX(0) rotate(0)}}"
+    },
+    {
+     "type": "scene",
+     "ancre": "faience",
+     "html": "<div class=\"pinceau\"><svg viewBox=\"0 0 680 260\" role=\"img\" aria-label=\"Détail agrandi d’une branche de faïence peinte, avec des pétales bleus et un cœur rouge\"><g class=\"trait\"><path d=\"M-10 201C134 233 163 45 319 130S513 248 693 71\" fill=\"none\" stroke=\"#fffdf6\" stroke-width=\"5\" stroke-linecap=\"round\"/><g fill=\"#fffdf6\"><path d=\"M75 191Q-4 145 52 92Q103 135 75 191M109 173Q107 90 193 62Q190 139 109 173M146 149Q199 158 233 197Q171 211 146 149M228 109Q230 50 288 40Q289 85 228 109M402 173Q452 86 514 142Q473 193 402 173M464 191Q497 224 558 221Q525 179 464 191M568 160Q548 86 606 48Q638 106 568 160M623 119Q664 116 689 149Q648 158 623 119\"/></g><g transform=\"translate(325 132)\" fill=\"#adcafa\"><path d=\"M-6-13C-77-86 1-124 0-46C18-130 91-65 17-11C108-39 97 48 21 16C79 87-12 106-1 32C-44 113-99 34-25 10C-110 16-77-63-6-13Z\"/><path d=\"M0-6Q-43-31-13-45L0-21Q13-57 33-30L12-8Q55-9 35 20L9 10Q18 53-11 39L-7 13Q-44 34-39 6Z\" fill=\"#fffdf6\"/><circle r=\"13\" fill=\"#eb543c\"/></g><g fill=\"#e8563c\"><circle cx=\"203\" cy=\"124\" r=\"7\"/><circle cx=\"545\" cy=\"174\" r=\"8\"/><circle cx=\"55\" cy=\"199\" r=\"5\"/></g></g></svg><div><h2>Le bleu au bout du pinceau</h2><p>À Coimbra, les peintres sur faïence décorent aussi bien des plats que des assiettes. Oiseaux, fleurs et feuillages se répondent sur l’émail blanc.</p><p>Suivez la tige du regard. À chaque feuille, le pinceau s’élargit, puis retrouve sa pointe.</p></div></div>",
+     "css": "&{background:#103b91;color:#fffdf6;overflow:clip}.pinceau{max-width:100rem;margin:auto;padding:clamp(2.5rem,6vw,6rem) 6% clamp(3.5rem,8vw,8rem)}svg{width:116%;margin:0 -8%;display:block;height:auto}.pinceau>div{max-width:46rem;margin:1rem auto 0;text-align:center}.pinceau h2{font-family:var(--titre);font-size:clamp(2.45rem,5.5vw,5.8rem);line-height:1.03;letter-spacing:-.035em;text-wrap:balance;color:inherit;margin:0 0 1.4rem}.pinceau p{font-size:clamp(1rem,1.4vw,1.25rem);line-height:1.65;max-width:36rem;margin:.8rem auto;color:inherit}@media(min-width:52rem){svg{width:100%;margin:-4% auto -2%}}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.trait{animation:peindre linear both;animation-timeline:view();animation-range:entry 5% cover 48%}}}@keyframes peindre{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}"
+    },
+    {
+     "type": "chapitres",
+     "elements": [
+      {
+       "ancre": "pain",
+       "titre": "Une miche pour toute la table",
+       "texte": "Dans l’Alentejo, le pain de blé se reconnaît à sa croûte épaisse et à sa mie serrée. On le coupe en tranches et chacun se sert. Le lendemain, même le pain rassis trouve sa place dans la soupe.",
+       "photo": "pain-partage"
+      },
+      {
+       "ancre": "azeite",
+       "titre": "Le filet d’huile d’olive",
+       "texte": "En portugais, l’huile d’olive se dit **azeite**. Sur des légumes encore chauds, elle se mêle au jus de cuisson. Un morceau de pain suffit pour recueillir ce qui reste au fond du plat.",
+       "photo": "huile-olive"
+      }
+     ]
+    },
+    {
+     "type": "scene",
+     "ancre": "acorda",
+     "html": "<div class=\"bol\"><figure><svg viewBox=\"0 0 480 480\" role=\"img\" aria-label=\"Bol d’açorda de l’Alentejo illustré, avec pain, coriandre et œuf poché\"><circle cx=\"240\" cy=\"248\" r=\"220\" fill=\"#d7dbe3\"/><circle cx=\"240\" cy=\"238\" r=\"220\" fill=\"#fff\" stroke=\"#154298\" stroke-width=\"5\"/><circle cx=\"240\" cy=\"238\" r=\"204\" fill=\"none\" stroke=\"#154298\" stroke-width=\"12\" stroke-dasharray=\"3 13\"/><circle cx=\"240\" cy=\"238\" r=\"184\" fill=\"#f6d784\" stroke=\"#154298\" stroke-width=\"3\"/><circle cx=\"240\" cy=\"238\" r=\"171\" fill=\"#e8b852\"/><g fill=\"none\" stroke=\"#fce2a1\" stroke-width=\"4\" stroke-linecap=\"round\"><path d=\"M115 171Q136 110 213 94M279 99Q359 110 384 201M369 292Q346 359 268 380M121 329Q85 276 94 217\"/></g><g stroke=\"#9c5928\" stroke-width=\"7\" fill=\"#f7d69e\" stroke-linejoin=\"round\"><path d=\"M120 140Q168 110 213 137L206 197L133 218L105 182Z\"/><path d=\"M282 271L351 239L374 292L337 338L274 328Z\"/><path d=\"M125 283L187 273L216 340L156 364L125 326Z\"/></g><g fill=\"#c59150\"><ellipse cx=\"159\" cy=\"161\" rx=\"8\" ry=\"4\"/><circle cx=\"180\" cy=\"181\" r=\"6\"/><circle cx=\"322\" cy=\"301\" r=\"8\"/><circle cx=\"173\" cy=\"314\" r=\"7\"/></g><path d=\"M201 170C239 124 314 152 320 211C349 273 270 303 226 281C158 290 145 205 201 170Z\" fill=\"#fffdf0\"/><circle cx=\"245\" cy=\"218\" r=\"41\" fill=\"#e38325\"/><path d=\"M222 209Q229 187 251 191\" stroke=\"#ffd685\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><g fill=\"#42693f\"><path d=\"M284 122Q256 108 270 94Q288 96 284 122Q301 89 315 110Q311 133 284 122M130 248Q101 253 106 231Q120 217 130 248Q140 208 155 236Q157 256 130 248M249 349Q212 365 220 334Q234 329 249 349Q249 317 268 326Q286 348 249 349M341 204Q320 181 344 171Q360 182 341 204Q375 183 372 209Q361 221 341 204\"/></g><g fill=\"#997a23\"><circle cx=\"234\" cy=\"116\" r=\"6\"/><circle cx=\"222\" cy=\"125\" r=\"3\"/><circle cx=\"314\" cy=\"364\" r=\"5\"/><circle cx=\"116\" cy=\"269\" r=\"3\"/></g></svg></figure><div><h2>Quand le pain devient soupe</h2><p>Dans l’<span lang=\"pt\">açorda à alentejana</span>, on pile l’ail et la coriandre avec du sel. On ajoute l’huile d’olive, puis l’eau chaude.</p><p>Le bouillon se verse sur les tranches de pain. Un œuf poché vient souvent compléter le bol.</p><p class=\"precision\">Une tradition de l’Alentejo, illustrée ici à titre d’exemple.</p></div></div>",
+     "css": "&{background:#fffdf7;color:#1a315c;overflow:clip}.bol{max-width:92rem;display:grid;gap:2.5rem;align-items:center;margin:auto;padding:3rem 6% 4.5rem}.bol figure{margin:0 auto;width:min(100%,34rem)}.bol svg{display:block;width:100%;height:auto}.bol h2{font:inherit;font-family:var(--titre);font-size:clamp(2.6rem,5.8vw,6rem);line-height:1.02;letter-spacing:-.04em;color:#103b91;margin:0 0 1.4rem;text-wrap:balance}.bol p{font-size:clamp(1.05rem,1.4vw,1.3rem);line-height:1.6;max-width:34rem;margin:.9rem 0}.bol span{font-style:italic}.bol .precision{font-size:.95rem;color:#53617a;margin-top:1.6rem}@media(min-width:52rem){.bol{grid-template-columns:1.15fr 1fr;gap:6%;padding-block:6rem}.bol figure{width:112%;max-width:none;margin-left:-15%}}@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.bol figure{animation:servir linear both;animation-timeline:view();animation-range:entry 0% cover 45%}}}@keyframes servir{from{transform:translate(-12%,8%) rotate(-16deg)}to{transform:translate(0,0) rotate(0deg)}}"
+    },
+    {
+     "type": "appel",
+     "titre": "Retrouver Le Lieutades à Gentilly",
+     "texte": "Consultez les informations disponibles sur le restaurant et les limites de cette maquette.",
+     "action": {
+      "texte": "Voir les informations pratiques",
+      "lien": "reservation.html"
+     }
+    }
+   ]
+  },
+  "reservation.html": {
+   "file": "reservation.html",
+   "titre": "Réserver et venir | Le Lieutades à Gentilly",
+   "description": "Le Lieutades est un restaurant portugais à Gentilly. Cette maquette non officielle ne permet pas encore d’appeler ni de réserver une table.",
+   "sections": [
+    {
+     "type": "entete",
+     "titre": "Réserver et venir",
+     "texte": "Le numéro du Lieutades n’est pas confirmé. Cette maquette ne permet donc ni d’appeler le restaurant ni de réserver une table."
+    },
+    {
+     "type": "scene",
+     "ancre": "coordonnees",
+     "html": "<div class=\"nappe\"><div class=\"serviette\"><div class=\"ourlet\"><div class=\"identite\"><svg viewBox=\"0 0 300 94\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"#16459e\" stroke-width=\"2.6\" stroke-linecap=\"round\"><path d=\"M9 68Q45 81 84 49Q112 27 150 47Q188 27 216 49Q255 81 291 68\"/><path d=\"M20 76Q56 84 93 56M280 76Q244 84 207 56\"/></g><g fill=\"#16459e\"><path d=\"M35 71Q14 34 49 34Q64 48 35 71M59 65Q52 24 85 30Q89 49 59 65M91 45Q102 13 124 30Q119 50 91 45M265 71Q286 34 251 34Q236 48 265 71M241 65Q248 24 215 30Q211 49 241 65M209 45Q198 13 176 30Q181 50 209 45\"/><path d=\"M150 45C123 25 135 6 150 23C169 5 177 28 158 44C187 33 187 61 160 55C172 78 143 85 150 58C129 81 111 53 140 51C111 37 136 29 150 45Z\"/></g><circle cx=\"150\" cy=\"48\" r=\"8\" fill=\"#bf3928\"/><circle cx=\"12\" cy=\"68\" r=\"4\" fill=\"#bf3928\"/><circle cx=\"288\" cy=\"68\" r=\"4\" fill=\"#bf3928\"/></svg><h2>Le Lieutades</h2><p>Restaurant portugais à Gentilly</p></div><div class=\"infos\"><div><h3>Téléphone</h3><p>Numéro non confirmé</p></div><div><h3>Adresse</h3><p>Gentilly <span>Rue et numéro non confirmés</span></p></div><div><h3>Horaires</h3><p>Jours et heures d’ouverture non confirmés</p></div></div></div></div></div>",
+     "css": "&{background:#123e92;color:#142c57;overflow:clip}.nappe{max-width:86rem;margin:auto;padding:clamp(1.6rem,6vw,6.5rem) clamp(.85rem,5vw,4rem)}.serviette{padding:clamp(.55rem,1.4vw,1.15rem);background:linear-gradient(90deg,transparent 0%,rgba(21,48,87,.045) 49.7%,rgba(255,255,255,.8) 50%,transparent 54%),linear-gradient(180deg,#fffefa 0%,#f7f6f0 49.7%,#fffefa 50.2%,#faf9f5 100%);box-shadow:0 1.5rem 2.8rem #061e543d}.ourlet{border:4px double #17449c;outline:1px solid #17449c;outline-offset:3px;position:relative;display:grid;gap:2rem;align-items:center;padding:clamp(1.5rem,5vw,5rem) clamp(1.1rem,4vw,4rem)}.ourlet:before,.ourlet:after{content:'';position:absolute;width:1rem;aspect-ratio:1;border:2px solid #16459e;background:#fffdf8;transform:rotate(45deg)}.ourlet:before{top:-.5rem;left:-.5rem}.ourlet:after{bottom:-.5rem;right:-.5rem}.identite{text-align:center}.identite svg{display:block;width:min(82%,16rem);height:auto;margin:0 auto .6rem}.identite h2{font-family:var(--titre);font-size:clamp(2.35rem,5.4vw,5.7rem);line-height:1.05;letter-spacing:-.045em;margin:0;color:#123e92;text-wrap:balance}.identite p{font-size:clamp(1rem,1.3vw,1.2rem);line-height:1.5;margin:.8rem auto 0;max-width:20rem}.infos>div{padding:1.1rem 0;border-bottom:1px dashed #91a3c5}.infos>div:first-child{padding-top:0}.infos>div:last-child{border:0;padding-bottom:0}.infos h3{font-family:var(--corps);font-weight:650;font-size:1.02rem;line-height:1.35;margin:0 0 .4rem;color:#123e92}.infos p{font-size:clamp(1.05rem,1.5vw,1.4rem);line-height:1.4;margin:0;color:#223657}.infos span{display:block;font-size:.95rem;color:#4f5d73;margin-top:.25rem}@media(min-width:52rem){.ourlet{grid-template-columns:1fr 1fr;gap:10%;padding-block:clamp(4rem,7vw,7.5rem)}.infos>div{padding:1.55rem 0}.identite svg{width:74%}}"
+    },
+    {
+     "type": "scene",
+     "ancre": "retour",
+     "html": "<div class=\"retour\"><a href=\"index.html\">Retour à l’accueil</a><a href=\"table-portugaise.html\">Découvrir les traditions portugaises</a></div>",
+     "css": "&{background:var(--fond)}.retour{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.5rem 3rem;padding:2rem 1.25rem 3rem;text-align:center}.retour a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;color:#123e92;font-size:1rem;line-height:1.45;text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}.retour a:hover,.retour a:focus-visible{color:#a22e1e;text-decoration-thickness:2px}"
+    }
+   ]
+  }
+ },
+ "photos": [
+  "images/faience-bleue.svg (1280 x 850) : azulejo, tile, pattern, ceramic, wall, facade, ornament, decorative, geometric, traditional, portugal, portuguese, architecture, texture, background, blue, yellow, white, mosaic, detail [banque Pixabay : Lenalensen (Pixabay)]",
+  "images/lin-blanc.svg (1280 x 857) : fabric, drape, fold, wrinkle, textile, cloth, curtain, pleat, cream, white, beige, texture, background, backdrop, soft, elegant, flowing, hanging, linen, abstract [banque Pixabay : CecilJames (Pixabay)]",
+  "images/huile-olive.svg (852 x 1280) : tomato, roasted, baked, oven-roasted, cherry-tomato, halved, seasoning, herb, olive-oil, food, ingredient, cooking, mediterranean, vegetarian, vegan, healthy, red, homemade, tray, closeup [banque Pixabay : LC-click (Pixabay)]",
+  "images/pain-partage.svg (1280 x 853) : bread, loaf, artisan, sourdough, homemade, baked, bakery, rustic, crusty, fresh, flour, wheat, dough, oven, kitchen, hand, cloth, food, round, golden [banque Pixabay : fancycrave1 (Pixabay)]",
+  "images/assiette-peinte.svg (853 x 1280) : easter, egg, painted, decorated, colorful, pastel, pink, white, gold, speckled, holiday, spring, tradition, festive, ceramic-plate, closeup, hand-painted, arrangement, still-life, celebration [banque Pixabay : marijana1 (Pixabay)]"
+ ],
+ "articles": [],
+ "pieces": {},
+ "pages": {
+  "index.html": "7ba6abbe48f7ddf5",
+  "table-portugaise.html": "12f62868c6ef4063",
+  "reservation.html": "c2a21d51c842c7fb"
+ }
+}

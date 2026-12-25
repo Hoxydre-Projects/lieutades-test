@@ -1,0 +1,10 @@
+/* D'après Uiverse.io, TISEPSE (perfect-pig-59), licence MIT. Couleurs, taille et mouvement réduit adaptés au kit. */
+.btn { --plein: var(--accent); --creux: var(--sur-accent); position: relative; z-index: 0; }
+.cta .btn { --plein: var(--sur-accent); --creux: var(--accent); }
+.btn, .cta .btn { background: var(--creux); color: var(--plein); border: 2px solid var(--plein); border-radius: 0; }
+.btn::before, .btn::after { content: ""; position: absolute; z-index: -1; background: var(--creux); transition: transform 0.3s ease-in-out; }
+.btn::before { inset: 8px -2px; }
+.btn::after { inset: -2px 8px; transition-delay: 0.2s; }
+.btn:is(:hover, :focus-visible)::before { transform: scaleY(0); }
+.btn:is(:hover, :focus-visible)::after { transform: scaleX(0); }
+@media (prefers-reduced-motion: reduce) { .btn, .btn::before, .btn::after { transition: none; } }
